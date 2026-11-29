@@ -1,0 +1,1 @@
+{"compilerOptions":{"allowJs":true,"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"module":"esnext","moduleResolution":"bundler","outDir":"bin","skipLibCheck":true,"strict":true,"target":"es2020","types":[]},"exclude":["node_modules","bin"],"include":["src/**/*"]}

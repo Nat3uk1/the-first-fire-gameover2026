@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "@dcl/js-runtime": "7.33.0",
+    "@dcl/sdk": "^7.0.0",
+    "ethers": "^6.17.0"
+  },
+  "description": "GAME OVER 2026 — The Final Boss Fight (Decentraland SDK7 scene)",
+  "devDependencies": {
+    "@dcl/sdk-commands": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=6.0.0"
+  },
+  "name": "gameover2026",
+  "scripts": {
+    "build": "sdk-commands build",
+    "deploy": "sdk-commands deploy",
+    "start": "sdk-commands start",
+    "upgrade": "npm i --save-dev @dcl/sdk@latest"
+  },
+  "version": "1.0.0"
+}

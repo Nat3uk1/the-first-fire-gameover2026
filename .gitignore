@@ -1,0 +1,8 @@
+node_modules/
+bin/
+.decentraland/
+*.log
+
+# NEVER commit wallet secrets
+deployer-wallet.json
+.wallet-tools/
